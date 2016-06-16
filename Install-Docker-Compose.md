@@ -1,4 +1,4 @@
-## Editing Install Docker Compose On CentOS 7
+## Install Docker Compose On CentOS 7
 
 ### Install Docker Engine:  
 1. Log into your machine as a user with sudo or root privileges.

@@ -32,8 +32,42 @@
   
   ```
   curl -L https://github.com/docker/compose/releases/download/1.8.0-rc1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
+  ```
+
+1. Apply executable permissions to the binary:  
+  ```
   chmod +x /usr/local/bin/docker-compose
   ```
+
+1. Optionally, install [command completion](https://docs.docker.com/compose/completion/) for the bash and zsh shell.  
+  bash  
+  Place the completion script in /etc/bash_completion.d/ (/usr/local/etc/bash_completion.d/ on a Mac), using e.g.  
+  ```
+   curl -L https://raw.githubusercontent.com/docker/compose/$(docker-compose version --short)/contrib/completion/bash/docker-compose > /etc/bash_completion.d/docker-compose
+  ```  
+
+  Zsh  
+  Place the completion script in your /path/to/zsh/completion, using e.g. ~/.zsh/completion/  
+  ```
+  mkdir -p ~/.zsh/completion
+curl -L https://raw.githubusercontent.com/docker/compose/$(docker-compose version --short)/contrib/completion/zsh/_docker-compose > ~/.zsh/completion/_docker-compose
+  ```
+
+  Include the directory in your $fpath, e.g. by adding in ~/.zshrc  
+  ```
+  fpath=(~/.zsh/completion $fpath)
+  ```
+
+  Make sure compinit is loaded or do it by adding in ~/.zshrc  
+  ```
+  autoload -Uz compinit && compinit -i
+  ```
+
+  Then reload your shell
+  ```
+  exec $SHELL -l
+  ```
+ 
 
 
 

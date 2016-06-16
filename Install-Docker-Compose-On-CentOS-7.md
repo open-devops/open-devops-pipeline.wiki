@@ -22,7 +22,18 @@
   $ sudo yum install docker-engine
   ```
 
+### Install Docker Compose:  
+1. Go to the [Compose repository release page on GitHub](https://github.com/docker/compose/releases).
 
+1. Follow the instructions from the release page and run the curl command, which the release page specifies, in your terminal.  
+
+  The following is an example command illustrating the format:
+
+  
+  ```
+  curl -L https://github.com/docker/compose/releases/download/1.8.0-rc1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
+  chmod +x /usr/local/bin/docker-compose
+  ```
 
 
 

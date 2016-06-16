@@ -40,6 +40,7 @@
   ```
 
 1. Optionally, install [command completion](https://docs.docker.com/compose/completion/) for the bash and zsh shell.  
+
   bash  
   Place the completion script in /etc/bash_completion.d/ (/usr/local/etc/bash_completion.d/ on a Mac), using e.g.  
   ```
@@ -67,7 +68,12 @@ curl -L https://raw.githubusercontent.com/docker/compose/$(docker-compose versio
   ```
   exec $SHELL -l
   ```
- 
+
+1. Test the installation.  
+  ```
+  docker-compose --version
+  docker-compose version: 1.7.1
+  ``` 
 
 
 
